@@ -1,0 +1,6 @@
+{
+  "name": "ChainTrace Forensics",
+  "description": "Blockchain Transaction Intelligence & Forensic Analysis Platform featuring H1 multi-input clustering, H2 change address detection, H3 known entity tagging, fund-flow graph forensics, case management, and exportable forensic reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
