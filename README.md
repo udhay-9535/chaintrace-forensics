@@ -491,17 +491,6 @@ Security considerations include:
 
 ### Sensitive Files
 
-The following should never be committed:
-
-```text
-.env
-.env.local
-private keys
-API keys
-database passwords
-wallet credentials
-authentication secrets
-```
 
 Recommended `.gitignore` entries:
 
